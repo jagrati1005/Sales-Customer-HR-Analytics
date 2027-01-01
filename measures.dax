@@ -1,0 +1,7 @@
+Total Employees = COUNTROWS(hr_clean)
+Employees Left = SUM(hr_clean[AttritionFlag])
+Active Employees = [Total Employees] - [Employees Left]
+Attrition Rate = DIVIDE([Employees Left], [Total Employees])
+Avg Monthly Income = AVERAGE(hr_clean[MonthlyIncome])
+Avg Age = AVERAGE(hr_clean[Age])
+Avg Tenure = AVERAGE(hr_clean[YearsAtCompany])

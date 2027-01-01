@@ -1,0 +1,9 @@
+Business observations (based on Jan-Mar 2019 sales)
+1. Total sales were about 322,967 from 1,000 invoices (average 322.97 per invoice). Sales include 5% tax.
+2. Sales fell from January (116,292) to February (97,219), then partly recovered in March (109,456). February has fewer days, so compare daily averages too.
+3. Food and beverages leads (56,145); Health and beauty is lowest (49,194). Action: test offers and better shelf placement for Health and beauty.
+4. Naypyitaw is slightly ahead (110,569); Yangon and Mandalay are almost equal (about 106,200).
+5. Cash and e-wallet are used more than credit cards. Action: keep e-wallet checkout smooth.
+6. Members contribute only slightly more than normal customers (164,223 vs 158,743). Action: strengthen membership benefits.
+Cleaning: checked duplicates and missing values (none found), converted dates, added Month, removed Time and the constant gross margin % column.
+Limitation: public sample dataset covering only three months, so no seasonal conclusions.
